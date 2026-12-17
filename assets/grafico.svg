@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 252" role="img" aria-label="Sessions per phase">
+<rect width="760" height="252" fill="#21100c"/>
+<text x="36" y="48" font-family="sans-serif" font-size="26" font-weight="700" fill="#ffffff">ARA 1354 · sessions per phase</text>
+<text x="36" y="96" font-family="sans-serif" font-size="17" fill="#ffe3d6">Explore</text>
+<rect x="270" y="76" width="200" height="26" rx="13" fill="#ff7f50"/>
+<text x="484" y="96" font-family="sans-serif" font-size="17" font-weight="700" fill="#fbbf24">6</text>
+<text x="36" y="150" font-family="sans-serif" font-size="17" fill="#ffe3d6">Build</text>
+<rect x="270" y="130" width="400" height="26" rx="13" fill="#ff7f50"/>
+<text x="684" y="150" font-family="sans-serif" font-size="17" font-weight="700" fill="#fbbf24">12</text>
+<text x="36" y="204" font-family="sans-serif" font-size="17" fill="#ffe3d6">Polish</text>
+<rect x="270" y="184" width="200" height="26" rx="13" fill="#ff7f50"/>
+<text x="484" y="204" font-family="sans-serif" font-size="17" font-weight="700" fill="#fbbf24">6</text>
+</svg>
