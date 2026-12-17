@@ -1,0 +1,12 @@
+{
+  "theme": "Tide and Ribbon",
+  "dancers": 12,
+  "minutes": 25,
+  "level": "intermediate",
+  "weeks": 8,
+  "sessionsPerWeek": 3,
+  "props": [
+    "ribbons",
+    "chairs"
+  ]
+}
